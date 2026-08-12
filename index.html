@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Srija! 🎉</title>
+  <style>
+    :root {
+      --primary-color: #ff6b81;
+      --secondary-color: #f8a5c2;
+      --bg-color: #fff9fa;
+      --text-color: #2f3542;
+      --card-bg: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+      color: white;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 20px rgba(255, 117, 140, 0.3);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .wish-btn {
+      margin-top: 20px;
+      padding: 12px 28px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #ff4757;
+      background: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    .wish-btn:hover {
+      transform: scale(1.05);
+      background-color: #ffeae8;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-bottom: 3px solid var(--secondary-color);
+    }
+
+    .card-content {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex-grow: 1;
+    }
+
+    .card-content h3 {
+      color: var(--primary-color);
+      margin-bottom: 8px;
+    }
+
+    .quote {
+      font-style: italic;
+      color: #57606f;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      padding: 20px;
+      color: #a4b0be;
+    }
+
+    /* Confetti Styling */
+    .confetti {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      background-color: #f00;
+      top: -10px;
+      z-index: 999;
+      pointer-events: none;
+      animation: fall 3s linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Happy Birthday, Srija! 🎉✨</h1>
+    <p>Celebrating the wonderful moments, laughter, and lifelong memories we share.</p>
+    <button class="wish-btn" onclick="triggerConfetti()">Click for Birthday Magic! 🎈</button>
+  </header>
+
+  <main class="gallery">
+
+    <!-- Card 1 -->
+    <div class="card">
+      <img src="SRI 2.jpg" alt="Srija smiling under flowers">
+      <div class="card-content">
+        <h3>Bright & Beautiful Memories</h3>
+        <p class="quote">"A true friend is like a flower—bringing color, warmth, and grace to every season of life."</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img src="SRI 1_edited.jpg" alt="Srija reaching for bubbles">
+      <div class="card-content">
+        <h3>Chasing Joy</h3>
+        <p class="quote">"May your life always be filled with moments of wonder, joy, and lighthearted laughter."</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <img src="IMG_20200809_183555_774.jpg" alt="Artistic Portrait of Srija">
+      <div class="card-content">
+        <h3>One of a Kind</h3>
+        <p class="quote">"Friendship isn't about being inseparable, it's about being separated and knowing nothing changes."</p>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <img src="20200503_185850.jpg" alt="Close-up smile portrait">
+      <div class="card-content">
+        <h3>A Smile That Brightens Days</h3>
+        <p class="quote">"Count your life by smiles, not tears. Count your age by friends, not years."</p>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+      <img src="IMG-20220215-WA0013.jpg" alt="Group photo at event">
+      <div class="card-content">
+        <h3>Celebrations & Gatherings</h3>
+        <p class="quote">"Good times are better and hard times are easier with true friends around."</p>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card">
+      <img src="IMG-20201114-WA0024 (1).jpg" alt="Outdoor friends group photo">
+      <div class="card-content">
+        <h3>The Gang's All Here</h3>
+        <p class="quote">"There are friends, there is family, and then there are friends that become family."</p>
+      </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="card">
+      <img src="IMG-20220215-WA0009.jpg" alt="Wedding celebration group photo">
+      <div class="card-content">
+        <h3>Unforgettable Milestones</h3>
+        <p class="quote">"Making memories with you is my absolute favorite thing to do."</p>
+      </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="card">
+      <img src="IMG_20181110_210021.jpg" alt="Fun group selfie">
+      <div class="card-content">
+        <h3>Fun & Crazy Times</h3>
+        <p class="quote">"Real friendship is when you walk into their house and your Wi-Fi connects automatically—and the laughs never stop!"</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Created with ❤️ to celebrate Srija's Special Day!</p>
+  </footer>
+
+  <script>
+    function triggerConfetti() {
+      const colors = ['#ff4757', '#2ed573', '#1e90ff', '#ffa502', '#7d5fff'];
+      for (let i = 0; i < 50; i++) {
+        const confetti = document.createElement('div');
+        confetti.className = 'confetti';
+        confetti.style.left = Math.random() * 100 + 'vw';
+        confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        confetti.style.animationDuration = (Math.random() * 2 + 1) + 's';
+        document.body.appendChild(confetti);
+
+        setTimeout(() => confetti.remove(), 3000);
+      }
+    }
+  </script>
+</body>
+</html>
